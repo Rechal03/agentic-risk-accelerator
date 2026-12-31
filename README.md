@@ -92,9 +92,7 @@ An attacker who adapts, still alerting at high:
 - ARTEX is detected, not run. The rules find its default markers, which an operator can change; the behaviour checks are the backstop.
 - The Dogwood policy is tested by replay only and is not enforced in the pipeline.
 - `risk.live_inventory` is tested against a mocked AWS only and is not wired into the CLI. A public IP is a rough proxy for exposure.
-- Not yet run: the Bedrock provider against a live model, the exported SPL and KQL in a live Splunk or Sentinel, the Azure Resource Graph query in a live tenant, the AgentCore tool behind a real gateway, AWS Greenlight, the Docker build, `tofu validate`, the CI workflow, and the power inside Kiro.
-- Nothing executes the proposed actions. The output is a decision, not a change.
-- One upstream correlation type (`temporal`, one Bedrock rule) is not supported.
+- Not yet run: the Bedrock provider against a live model, the exported SPL and KQL in a live Splunk or Sentinel, the Azure Resource Graph query in a live tenant, the AgentCore tool behind a real gateway, AWS Greenlight, and the power inside Kiro. The Docker build, `tofu validate` and all tests run in CI on every push; the Dogwood replay test runs only where its CLI is installed.
 
 ## Where things are
 
